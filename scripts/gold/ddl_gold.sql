@@ -11,6 +11,7 @@ Script Purpose:
 
 Usage:
     - This views can be queried directly for analytics and reporting.
+==============================================================================
 */
 
 
