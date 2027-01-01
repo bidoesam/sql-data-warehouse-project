@@ -114,7 +114,7 @@ Let's stay in touch! Feel free to connect with me on the following platforms:
 
 ## 🛡️ License
 
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
+This project is **view-only**. All rights reserved © 2026 Abdelrahman Essam (ENYX). You may read the code for reference, but you may not copy, modify, distribute, or reuse it without prior written permission. See [LICENSE](LICENSE).
 
 ## 🌟 About Me
 
